@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "strict": true, "noEmit": true, "jsx": "preserve", "target": "ES2022", "module": "ESNext",
+    "moduleResolution": "Bundler", "lib": ["ES2022", "DOM"], "skipLibCheck": true,
+    "esModuleInterop": true, "allowSyntheticDefaultImports": true, "types": [], "noFallthroughCasesInSwitch": true
+  },
+  "include": [
+    "stubs.d.ts",
+    "../../mobile/app/**/*.ts", "../../mobile/app/**/*.tsx",
+    "../../mobile/components/**/*.tsx",
+    "../../mobile/lib/**/*.ts", "../../mobile/lib/**/*.tsx"
+  ]
+}
